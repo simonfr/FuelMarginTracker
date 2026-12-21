@@ -1,1 +1,1 @@
-{"cp":"59493","stations":[{"id":"59493001","brand":"Indépendant","adresse":"186 RUE DES FUSILLES","ville":"VILLENEUVE D'ASCQ","lat":50.612179000000005,"lng":3.159863,"history":{"Gazole":[{"date":"2026-10-19","price":2.29}]}}]}
+{"cp":"59493","stations":[{"id":"59493001","brand":"Indépendant","adresse":"186 RUE DES FUSILLES","ville":"VILLENEUVE D'ASCQ","lat":50.612218106704,"lng":3.1596919352951,"history":{"Gazole":[{"date":"2026-10-19","price":2.29},{"date":"2026-12-21","price":2.05}],"SP95":[{"date":"2026-12-21","price":1.99}],"SP98":[{"date":"2026-12-21","price":1.99}]}}]}
